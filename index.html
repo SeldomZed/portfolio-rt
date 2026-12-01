@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Zeid IBRAHEEM – Réseaux · Sécurité · Informatique</title>
+    <title>Zeid IBRAHEEM – Réseaux · Systèmes · Informatique</title>
     <meta name="description"
         content="Portfolio de Zeid IBRAHEEM, étudiant en BUT Réseaux &amp; Télécommunications à Nancy. Recherche un stage de 10 semaines, du 12 avril au 18 juin 2027 : réseaux, télécoms ou informatique.">
     <link rel="stylesheet" href="style.css">
@@ -30,11 +30,10 @@
                             class="colon">:</span><span class="path">~</span><span class="dollar">$</span> <span
                             class="cmd">whoami</span></div>
                     <h1>Zeid <span class="accent">IBRAHEEM</span></h1>
-                    <p class="role"><span class="tag">&lt;</span> Étudiant BUT R&amp;T · Réseaux, Sécurité &amp; Informatique<span
-                            class="tag">/&gt;</span></p>
+                    <p class="role"><span class="tag">&lt;</span>Étudiant BUT R&amp;T · Réseaux, Systèmes &amp; Informatique <span class="tag">/&gt;</span></p>
                     <div class="badges">
                         <span class="badge badge-green">🎓 Étudiant à l'IUT Nancy-Brabois</span>
-                        <span class="badge">📍 Nancy / Grand Est</span>
+                        <span class="badge">📍 Nancy / Nice · Mobile France entière</span>
                         <span class="badge badge-orange">🔎 Stage : 12 avril → 18 juin 2027</span>
                     </div>
                 </div>
@@ -113,22 +112,22 @@
                 <div class="about-stats">
                     <div class="stat-card">
                         <div class="stat-icon">🛡️</div>
-                        <h4 class="counter" data-target="3">0</h4>
+                        <h4 class="counter" data-count="#experience .timeline-item">3</h4>
                         <p>EXPÉRIENCES PROFESSIONNELLES</p>
                     </div>
                     <div class="stat-card">
                         <div class="stat-icon">🔧</div>
-                        <h4 class="counter" data-target="15">0</h4>
+                        <h4 class="counter" data-count="#tab-outils .tool-item">14</h4>
                         <p>OUTILS TECHNIQUES PRATIQUÉS</p>
                     </div>
                     <div class="stat-card">
                         <div class="stat-icon">💻</div>
-                        <h4 class="counter" data-target="9">0</h4>
+                        <h4 class="counter" data-count="#projets .project-card">6</h4>
                         <p>PROJETS TECHNIQUES</p>
                     </div>
                     <div class="stat-card">
                         <div class="stat-icon">🌐</div>
-                        <h4 class="counter" data-target="3">0</h4>
+                        <h4 class="counter" data-count="#langues .language-card">3</h4>
                         <p>LANGUES PARLÉES</p>
                     </div>
                 </div>
@@ -137,7 +136,7 @@
             <!-- Languages -->
             <div class="languages-section">
                 <h3>Langues</h3>
-                <div class="language-cards">
+                <div class="language-cards" id="langues">
                     <div class="language-card">
                         <h4>Français</h4>
                         <p>Langue maternelle</p>
@@ -171,15 +170,14 @@
                         <p>4 séances/semaine</p>
                     </div>
                     <div class="language-card">
-                        <h4>Lutte/Natation</h4>
-                        <p>2 ans/6ans</p>
+                        <h4>Lutte et natation</h4>
+                        <p>Lutte (2 ans), natation (6 ans)</p>
                     </div>
                     <div class="language-card">
                         <h4>Échecs</h4>
-                        <p>1100 elos</p>
                     </div>
                     <div class="language-card">
-                        <h4>New Tech et Géopolitique</h4>
+                        <h4>Veille technologique</h4>
                     </div>
                 </div>
             </div>
@@ -445,7 +443,6 @@
                     <div class="tool-item"><span class="tool-icon">🌐</span><span>Cisco Packet Tracer</span></div>
                     <div class="tool-item"><span class="tool-icon">🔬</span><span>Postman</span></div>
                     <div class="tool-item"><span class="tool-icon">🎯</span><span>Metasploit</span></div>
-                    <div class="tool-item"><span class="tool-icon">🕷️</span><span>Burp Suite</span></div>
                     <div class="tool-item"><span class="tool-icon">🔑</span><span>SSH / OpenSSH</span></div>
                     <div class="tool-item"><span class="tool-icon">🛡️</span><span>iptables / ufw</span></div>
                     <div class="tool-item"><span class="tool-icon">🐙</span><span>Git / GitHub</span></div>
@@ -465,7 +462,7 @@
             <div class="projects-grid">
 
                 <div class="project-card featured">
-                    <div class="project-tag">🏠 Réseau &amp; Système – Projet perso</div>
+                    <div class="project-tag">🏠 Réseau &amp; système · Perso</div>
                     <h3>homelab-control : piloter mon PC à distance</h3>
                     <p>Allumer, surveiller et piloter ma tour depuis mon téléphone, à travers le réseau partagé de ma
                         résidence, sans accès à la box. Un vieux portable sous Debian sert de serveur 24 h/24 : il
@@ -480,7 +477,29 @@
                 </div>
 
                 <div class="project-card">
-                    <div class="project-tag">📱 Appli + Serveur – Projet perso</div>
+                    <div class="project-tag">🌐 Réseau · IUT</div>
+                    <h3>Infrastructure Réseau Simulée</h3>
+                    <p>Conception d'une topologie d'entreprise sous Cisco Packet Tracer : adressage IP, segmentation par
+                        VLANs, routage inter-VLAN, configuration de services réseau et mise en place d'ACL pour filtrer
+                        le trafic.</p>
+                    <div class="project-tech">
+                        <span>Cisco Packet Tracer</span><span>VLAN</span><span>Routage</span><span>ACL</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-tag">🔍 Réseau &amp; analyse · IUT</div>
+                    <h3>Lab d'Analyse Réseau</h3>
+                    <p>Mise en place d'un environnement virtualisé avec plusieurs machines afin d'analyser des échanges
+                        réseau. Capture et étude de trafic avec Wireshark/tcpdump, identification de protocoles,
+                        observation de flux anormaux et rédaction de constats techniques.</p>
+                    <div class="project-tech">
+                        <span>Wireshark</span><span>tcpdump</span><span>VirtualBox</span><span>Linux</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-tag">📱 Appli + serveur · Perso</div>
                     <h3>my-pdfs : ma bibliothèque PDF</h3>
                     <p>Appli Android pour lire, classer et annoter mes PDF, reliée à mon propre serveur : API en
                         Python, base SQLite avec recherche plein texte, lecture en streaming et sauvegardes
@@ -494,42 +513,7 @@
                 </div>
 
                 <div class="project-card">
-                    <div class="project-tag">📱 Dev Mobile – Pro</div>
-                    <h3>Application ERP Mobile (Enodea)</h3>
-                    <p>Développement d'une application ERP mobile en contexte professionnel : intégration d'APIs REST,
-                        gestion de données locales, participation aux tests et adaptation aux besoins métier.</p>
-                    <div class="project-tech">
-                        <span>Flutter</span><span>Dart</span><span>ObjectBox</span><span>REST API</span>
-                    </div>
-                    <div class="project-link">
-                        <span class="pro-badge">Expérience professionnelle</span>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-tag">🌐 Réseaux</div>
-                    <h3>Infrastructure Réseau Simulée</h3>
-                    <p>Conception d'une topologie d'entreprise sous Cisco Packet Tracer : adressage IP, segmentation par
-                        VLANs, routage inter-VLAN, configuration de services réseau et mise en place d'ACL pour filtrer
-                        le trafic.</p>
-                    <div class="project-tech">
-                        <span>Cisco Packet Tracer</span><span>VLAN</span><span>Routage</span><span>ACL</span>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-tag">🔍 Réseaux &amp; Analyse</div>
-                    <h3>Lab d'Analyse Réseau</h3>
-                    <p>Mise en place d'un environnement virtualisé avec plusieurs machines afin d'analyser des échanges
-                        réseau. Capture et étude de trafic avec Wireshark/tcpdump, identification de protocoles,
-                        observation de flux anormaux et rédaction de constats techniques.</p>
-                    <div class="project-tech">
-                        <span>Wireshark</span><span>tcpdump</span><span>VirtualBox</span><span>Linux</span>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-tag">🐧 Linux &amp; Scripting</div>
+                    <div class="project-tag">🐧 Linux &amp; scripts · Perso</div>
                     <h3>Scripts de Surveillance Système</h3>
                     <p>Développement de scripts Bash/Python pour automatiser des contrôles système : surveillance des
                         connexions actives, lecture de logs, suivi de processus et génération de rapports simples.</p>
@@ -539,7 +523,7 @@
                 </div>
 
                 <div class="project-card">
-                    <div class="project-tag">🌍 Web</div>
+                    <div class="project-tag">🌍 Web · Perso</div>
                     <h3>Site d'un restaurant de Nancy</h3>
                     <p>Site vitrine d'un restaurant semi-gastronomique, dans un style sobre noir, blanc et or. Fait à
                         la main, sans framework, et hébergé sur GitHub Pages.</p>
@@ -549,26 +533,6 @@
                     <div class="project-link">
                         <a href="https://zeid-ibraheem.github.io/le-27-gambetta/" target="_blank" rel="noopener">Voir le site →</a>
                         <a href="https://github.com/Zeid-Ibraheem/le-27-gambetta" target="_blank" rel="noopener">GitHub →</a>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-tag">🌍 Dev Web – Freelance</div>
-                    <h3>Sites Web sur Mesure</h3>
-                    <p>Création de sites vitrines et interfaces web pour clients internationaux, avec gestion du besoin,
-                        conception et livraison.</p>
-                    <div class="project-tech">
-                        <span>HTML/CSS</span><span>JavaScript</span><span>Relation client</span>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-tag">🎯 CTF</div>
-                    <h3>Challenges CTF (TryHackMe / Root-Me)</h3>
-                    <p>Participation à des challenges d'initiation en cybersécurité : analyse réseau, web, cryptographie
-                        basique, reconnaissance et compréhension de vulnérabilités en environnement contrôlé.</p>
-                    <div class="project-tech">
-                        <span>TryHackMe</span><span>Root-Me</span><span>Nmap</span><span>Analyse réseau</span>
                     </div>
                 </div>
 
@@ -750,7 +714,7 @@
                         </a>
                         <div class="contact-item">
                             <div class="contact-icon-wrap">📍</div>
-                            <div><strong>Localisation</strong><span>Nancy, Grand Est – France</span></div>
+                            <div><strong>Localisation</strong><span>Nancy / Nice · Mobile France entière</span></div>
                         </div>
                         <a href="https://www.linkedin.com/in/zeid-ibraheem11/" target="_blank" rel="noopener" class="contact-item">
                             <div class="contact-icon-wrap">💼</div>
@@ -814,11 +778,11 @@
             <div class="footer-content">
                 <span class="footer-name">Zeid IBRAHEEM</span>
                 <span class="footer-sep">·</span>
-                <span class="footer-role">Réseaux · Sécurité · Informatique</span>
+                <span class="footer-role">Réseaux · Systèmes · Informatique</span>
                 <span class="footer-sep">·</span>
-                <span class="footer-copy">© 2025 - 3000</span>
+                <span class="footer-copy">© <span id="annee">2026</span></span>
             </div>
-            <div class="footer-ascii">[ Connecter · Administrer · Sécuriser ]</div>
+            <div class="footer-ascii">Connecter · Administrer · Sécuriser</div>
         </div>
     </footer>
 

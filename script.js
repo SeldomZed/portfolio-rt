@@ -124,10 +124,7 @@ const observer = new IntersectionObserver((entries) => {
 
             // Counters
             const counters = entry.target.querySelectorAll('.counter');
-            counters.forEach(counter => {
-                const target = parseInt(counter.getAttribute('data-target'));
-                animateCounter(counter, target);
-            });
+            counters.forEach(counter => animateCounter(counter, countOf(counter)));
 
             observer.unobserve(entry.target);
         }
@@ -144,6 +141,18 @@ document.querySelectorAll('section, .stat-card, .skill-card, .project-card, .tim
 setTimeout(() => {
     animateSkillBars(document.querySelector('.tab-content.active'));
 }, 500);
+
+// ─── COUNTERS ───
+// Chaque compteur compte les éléments de la page désignés par data-count :
+// ajouter un projet ou un outil met le chiffre à jour tout seul.
+function countOf(el) {
+    return document.querySelectorAll(el.getAttribute('data-count')).length;
+}
+document.querySelectorAll('.counter').forEach(el => { el.textContent = countOf(el); });
+
+// ─── YEAR ───
+const annee = document.getElementById('annee');
+if (annee) annee.textContent = new Date().getFullYear();
 
 // ─── COUNTER ANIMATION ───
 function animateCounter(el, target) {
